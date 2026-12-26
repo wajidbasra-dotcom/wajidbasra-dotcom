@@ -3,10 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://wajidbasra-dotcom.github.io/"><img src="assets/btn-website.png" width="24%" alt="Visit website"></a>
-  <a href="https://wajidbasra-dotcom.github.io/work.html"><img src="assets/btn-work.png" width="24%" alt="Selected work"></a>
-  <a href="https://www.linkedin.com/in/wajid-aali"><img src="assets/btn-linkedin.png" width="24%" alt="LinkedIn"></a>
-  <a href="mailto:wajidbasra248@gmail.com"><img src="assets/btn-email.png" width="24%" alt="Email me"></a>
+  <a href="https://wajidbasra-dotcom.github.io/"><img src="assets/btn-website.png" width="32%" alt="Visit website"></a>
+  <a href="https://wajidbasra-dotcom.github.io/work.html"><img src="assets/btn-work.png" width="32%" alt="Selected work"></a>
+  <a href="https://www.loom.com/share/4fb9c775f4e4443ca66b4ec0945ef843"><img src="assets/btn-video.png" width="32%" alt="Watch my video presentation"></a>
+  <a href="https://www.linkedin.com/in/wajid-aali"><img src="assets/btn-linkedin.png" width="32%" alt="LinkedIn"></a>
+  <a href="https://share.google/9Qr0ASc6SJL3LjAH0"><img src="assets/btn-google.png" width="32%" alt="Google profile"></a>
+  <a href="mailto:wajidbasra248@gmail.com"><img src="assets/btn-email.png" width="32%" alt="Email me"></a>
 </p>
 
 <p align="center">
@@ -16,6 +18,8 @@
 ## About me
 
 I'm an SEO Manager with 5+ years of experience in technical SEO, local search, content strategy and AI-powered discovery. I look at how a website is structured, how search engines access it and how its pages answer real queries. Then I turn the findings into clear priorities that teams can act on.
+
+I also work on Generative Engine Optimization (GEO), Answer Engine Optimization (AEO) and brand visibility in ChatGPT, Perplexity and Google AI Overviews.
 
 ## What I do
 
@@ -36,12 +40,37 @@ I'm an SEO Manager with 5+ years of experience in technical SEO, local search, c
   <img src="assets/process.png" width="100%" alt="Four steps: find the issue, set priorities, implement, measure">
 </p>
 
+## Experience
+
+<p align="center">
+  <img src="assets/now.png" width="100%" alt="Current role: SEO Manager and Strategist at RT Web Solutions, 2025 to present">
+</p>
+
+| Role | Company | Period | Focus |
+|---|---|---|---|
+| **SEO Strategy Manager** | Carpe Diem UK Ltd | 2024 to 2025 | SEO strategy, technical SEO, content and team performance |
+| **SEO Team Lead** | Beyond Marketing Solution | 2024 to 2025 | Led SEO specialists across technical, on-page and off-page work |
+| **SEO Specialist** (contract) | Megvi Digital Marketing, Dubai | 2024 | Keyword research, on-page optimization and performance analysis |
+| **GMB Expert** | Selecta Sol | Aug 2023 to Apr 2024 | Google Business Profiles, local citations and map visibility |
+| **Web SEO Expert** | Emaan Creation | Sep 2022 to Aug 2023 | Website speed, data markup and content optimization |
+| **SEO Executive** | WBM Company | Aug 2021 to Sep 2022 | SEO audits, action plans and campaign analysis |
+
+## Education and certificates
+
+<p align="center">
+  <img src="assets/cred-education.png" width="32%" alt="MPhil Physics, Riphah University, Faisalabad, 2021 to 2023">
+  <a href="https://lwfiles.mycourse.app/brightlocalacademy-public/ab21a5d3a2a9a633ba60de77861fa64e.png"><img src="assets/cred-brightlocal.png" width="32%" alt="BrightLocal Academy: Essential Google Business Profile Tasks for Agencies"></a>
+  <a href="https://static.semrush.com/academy/certificates/7bebb1d527/wajid-ali_25.pdf"><img src="assets/cred-semrush.png" width="32%" alt="Semrush Academy: SEO Essentials with Semrush, valid until May 2026"></a>
+</p>
+
+**Languages:** English and Urdu
+
 ## Tools I use
 
 | Area | Tools |
 |---|---|
 | **Analysis and reporting** | Google Search Console, GA4, Looker Studio |
-| **Research and crawling** | Ahrefs, Semrush, Screaming Frog |
+| **Research and crawling** | Ahrefs, Semrush, Screaming Frog, Google Keyword Planner, Ubersuggest |
 | **Local search** | Google Business Profile, BrightLocal, Local Falcon |
 | **Websites** | WordPress, Rank Math, Shopify |
 
@@ -51,4 +80,5 @@ Have a search challenge? Send me your website URL, target market and main SEO go
 
 **Email:** [wajidbasra248@gmail.com](mailto:wajidbasra248@gmail.com)<br>
 **LinkedIn:** [linkedin.com/in/wajid-aali](https://www.linkedin.com/in/wajid-aali)<br>
+**Google:** [Wajid Ali, SEO Strategy Manager](https://share.google/9Qr0ASc6SJL3LjAH0)<br>
 **Website:** [wajidbasra-dotcom.github.io](https://wajidbasra-dotcom.github.io/)
