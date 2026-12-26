@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://wajidbasra-dotcom.github.io/"><img src="assets/hero.png" width="100%" alt="Wajid Basra, SEO Manager and Technical SEO Strategist in Lahore, Pakistan, working across international markets"></a>
+  <a href="https://wajidbasra-dotcom.github.io/"><img src="assets/hero.png" width="100%" alt="Wajid Ali Basra, SEO Manager and Strategist in Lahore, Pakistan, working with international markets"></a>
 </p>
 
 <p align="center">
@@ -43,17 +43,23 @@ I also work on Generative Engine Optimization (GEO), Answer Engine Optimization 
 ## Experience
 
 <p align="center">
-  <img src="assets/now.png" width="100%" alt="Current role: SEO Manager and Strategist at RT Web Solutions, 2025 to present">
+  <img src="assets/experience.png" width="100%" alt="Career timeline from SEO Executive in 2021 to SEO Manager and Strategist at RT Web Solutions today. Full details are in the table below.">
 </p>
+
+<details>
+<summary><b>See what I did in each role</b></summary>
 
 | Role | Company | Period | Focus |
 |---|---|---|---|
+| **SEO Manager & Strategist** | RT Web Solutions | 2025 to present | End-to-end SEO, technical optimization, GEO, AEO and AIO, team leadership |
 | **SEO Strategy Manager** | Carpe Diem UK Ltd | 2024 to 2025 | SEO strategy, technical SEO, content and team performance |
 | **SEO Team Lead** | Beyond Marketing Solution | 2024 to 2025 | Led SEO specialists across technical, on-page and off-page work |
 | **SEO Specialist** (contract) | Megvi Digital Marketing, Dubai | 2024 | Keyword research, on-page optimization and performance analysis |
 | **GMB Expert** | Selecta Sol | Aug 2023 to Apr 2024 | Google Business Profiles, local citations and map visibility |
 | **Web SEO Expert** | Emaan Creation | Sep 2022 to Aug 2023 | Website speed, data markup and content optimization |
 | **SEO Executive** | WBM Company | Aug 2021 to Sep 2022 | SEO audits, action plans and campaign analysis |
+
+</details>
 
 ## Education and certificates
 
@@ -67,12 +73,9 @@ I also work on Generative Engine Optimization (GEO), Answer Engine Optimization 
 
 ## Tools I use
 
-| Area | Tools |
-|---|---|
-| **Analysis and reporting** | Google Search Console, GA4, Looker Studio |
-| **Research and crawling** | Ahrefs, Semrush, Screaming Frog, Google Keyword Planner, Ubersuggest |
-| **Local search** | Google Business Profile, BrightLocal, Local Falcon |
-| **Websites** | WordPress, Rank Math, Shopify |
+<p align="center">
+  <img src="assets/tools.png" width="100%" alt="Analysis: Google Search Console, Google Analytics 4, Looker Studio. Research: Ahrefs, Semrush, Screaming Frog, Google Keyword Planner, Ubersuggest. Local search: Google Business Profile, BrightLocal, Local Falcon. Websites: WordPress, Rank Math, Shopify.">
+</p>
 
 ## Let's talk
 
